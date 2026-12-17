@@ -1,4 +1,4 @@
-# 🚀 Unidad 1: Arquitecturas de Alta Disponibilidad y Escalabilidad
+#Unidad 1: Arquitecturas de Alta Disponibilidad y Escalabilidad
 
 ## Objetivos de aprendizaje
 
